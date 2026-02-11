@@ -1,8 +1,11 @@
 {
-  "name": "mcp",
+  "name": "@iflow-mcp/0xgval-evm-mcp-tools",
   "version": "1.0.0",
   "main": "main.js",
   "type": "module",
+  "bin": {
+    "iflow-mcp-0xgval-evm-mcp-tools": "./main.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node main.js"

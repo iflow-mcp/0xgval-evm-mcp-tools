@@ -1,15 +1,16 @@
+#!/usr/bin/env node
 /**
  * Ethereum Tools for Claude MCP
- * 
+ *
  * This is the main entry point for the Ethereum Tools server. It initializes the
  * MCP server, sets up Web3 connectivity, and registers the various tools for
  * smart contract analysis, balance checking, and blockchain data retrieval.
- * 
+ *
  * Environment variables required:
  * - ETH_RPC_URL: Ethereum RPC endpoint
  * - MORALIS_API_KEY: API key for Moralis
  * - ETHERSCAN_API_KEY: API key for Etherscan
- * 
+ *
  * @module ethereum-tools
  */
 
